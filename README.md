@@ -8,11 +8,11 @@
 
 **End-to-End GNS3 + VMware Enterprise OSPF Lab & Full TCP/IP Stack Wireshark Packet Dissections**
 
-[![GNS3](https://img.shields.io/badge/GNS3-Cisco%20IOS%20%26%20IOU-0B2447?style=for-the-badge&logo=cisco&logoColor=white)](01-Enterprise-OSPF-Capstone/)
-[![Wireshark](https://img.shields.io/badge/Wireshark-Byte--Level%20Hex%20Analysis-0E7490?style=for-the-badge&logo=wireshark&logoColor=white)](02-COS372-Network-Simulation-L2-L3/)
-[![VMware](https://img.shields.io/badge/VMware-9%20Live%20Server%20VMs-1D4ED8?style=for-the-badge&logo=vmware&logoColor=white)](01-Enterprise-OSPF-Capstone/)
-[![OSPF](https://img.shields.io/badge/Routing-OSPF%20Area%200%20%7C%20ECMP-0F766E?style=for-the-badge)](01-Enterprise-OSPF-Capstone/configs/)
-[![Labs](https://img.shields.io/badge/Reports-24%20Verified%20PDFs-6D28D9?style=for-the-badge)](04-Visual-Showcase/Naif_Alsubaie_Network_Protocols_And_Routing_Labs.pdf)
+[![GNS3](https://img.shields.io/badge/GNS3-Cisco_IOS_%26_IOU-1E3A5F?style=flat-square)](01-Enterprise-OSPF-Capstone/)
+[![Wireshark](https://img.shields.io/badge/Wireshark-Hex_Packet_Analysis-334155?style=flat-square)](02-COS372-Network-Simulation-L2-L3/)
+[![VMware](https://img.shields.io/badge/VMware-9_Live_Server_VMs-475569?style=flat-square)](01-Enterprise-OSPF-Capstone/)
+[![OSPF](https://img.shields.io/badge/OSPF-Area_0_%7C_ECMP-1E3A5F?style=flat-square)](01-Enterprise-OSPF-Capstone/configs/)
+[![Reports](https://img.shields.io/badge/Reports-24_Technical_PDFs-334155?style=flat-square)](04-Visual-Showcase/Naif_Alsubaie_Network_Protocols_And_Routing_Labs.pdf)
 
 *Completed across **COS 370 (Computer Network Protocols)** & **COS 372 (Computer Network Simulation)** — College of Applied Computer Science, King Saud University*
 
